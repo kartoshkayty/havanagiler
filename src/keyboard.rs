@@ -51,7 +51,7 @@ impl<'a> Keyboard<'a> {
             .into_bytes();
         text.push(0); // Wayland expects a NUL-terminated keymap.
         let size = u32::try_from(text.len()).context("virtual keyboard keymap is too large")?;
-        let fd = memfd_create("hypr-star-keymap", MemfdFlags::CLOEXEC)
+        let fd = memfd_create("havanagiler-keymap", MemfdFlags::CLOEXEC)
             .context("could not allocate the virtual keyboard's keymap file")?;
         let mut file = File::from(fd);
         file.write_all(&text)

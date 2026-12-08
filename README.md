@@ -1,4 +1,4 @@
-# hypr-star
+# havanagiler
 
 ![preview](./media/preview.png)
 
@@ -10,8 +10,8 @@ Rust-утилита для Hyprland: по F2 рисует звезду Дави�
 
 ```sh
 cargo build --release --locked
-./target/release/hypr-star --check
-./target/release/hypr-star --print-bind
+./target/release/havanagiler --check
+./target/release/havanagiler --print-bind
 ```
 
 `--check` проверяет расположение области и доступность виртуальной мыши и клавиатуры без движения курсора, кликов или нажатия клавиш. `--print-bind` печатает готовую строку `hl.bind` с абсолютным путём к бинарнику. Добавьте выведенную строку в свой Lua-конфиг Hyprland (в текущей настройке DMS — в [`binds-user.lua`](/home/kartoshka/.config/hypr/dms/binds-user.lua)) и выполните `hyprctl reload`. Откройте редактор с холстом внизу слева, выберите инструмент и нажмите F2. Не двигайте физическую мышь, пока идёт рисование. Если F2 уже настроена, достаточно пересобрать бинарник по тому же пути.

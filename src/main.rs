@@ -111,19 +111,19 @@ fn run() -> Result<()> {
         }
         [arg] if arg == "--help" || arg == "-h" => {
             println!(
-                "hypr-star              Draw a Star of David with Ctrl + left mouse button\n\
-                      hypr-star --check      Check Wayland and the region without sending input\n\
-                      hypr-star --print-bind Print the Hyprland Lua bind for {KEYBIND}"
+                "havanagiler              Draw a Star of David with Ctrl + left mouse button\n\
+                      havanagiler --check      Check Wayland and the region without sending input\n\
+                      havanagiler --print-bind Print the Hyprland Lua bind for {KEYBIND}"
             );
             Ok(())
         }
-        _ => bail!("usage: hypr-star [--check | --print-bind | --help]"),
+        _ => bail!("usage: havanagiler [--check | --print-bind | --help]"),
     }
 }
 
 fn main() {
     if let Err(err) = run() {
-        eprintln!("hypr-star: {err:#}");
+        eprintln!("havanagiler: {err:#}");
         std::process::exit(1);
     }
 }
@@ -163,11 +163,11 @@ mod tests {
 
     #[test]
     fn bind_quotes_a_path_for_lua_and_shell() {
-        let bind = lua_bind("/some path/with'\"quotes/hypr-star");
+        let bind = lua_bind("/some path/with'\"quotes/havanagiler");
         assert_eq!(
             bind,
             format!(
-                r#"hl.bind("{KEYBIND}", hl.dsp.exec_cmd("'/some path/with'\\''\"quotes/hypr-star'"))"#
+                r#"hl.bind("{KEYBIND}", hl.dsp.exec_cmd("'/some path/with'\\''\"quotes/havanagiler'"))"#
             )
         );
     }

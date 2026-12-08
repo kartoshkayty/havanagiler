@@ -256,7 +256,7 @@ fn lock_drawing() -> Result<Option<OwnedFd>> {
         .filter(|d| !d.is_empty())
         .context("XDG_RUNTIME_DIR is not set; run inside the Hyprland session")?;
     let file = open(
-        PathBuf::from(dir).join("hypr-star.lock"),
+        PathBuf::from(dir).join("havanagiler.lock"),
         OFlags::CREATE | OFlags::RDWR | OFlags::NOFOLLOW | OFlags::CLOEXEC,
         Mode::RUSR | Mode::WUSR,
     )
