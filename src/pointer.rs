@@ -39,9 +39,9 @@ use wayland_protocols_wlr::virtual_pointer::v1::client::{
 };
 
 const BTN_LEFT: u32 = 0x110; // Linux evdev button code
-const MAX_STEP: f64 = 8.0;
-const MOTION_PAUSE: Duration = Duration::from_millis(8);
-const BUTTON_PAUSE: Duration = Duration::from_millis(30);
+const MAX_STEP: f64 = 2.0;
+const MOTION_PAUSE: Duration = Duration::from_millis(10);
+const BUTTON_PAUSE: Duration = Duration::from_millis(50);
 
 struct Output {
     proxy: WlOutput,
