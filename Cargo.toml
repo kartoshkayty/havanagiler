@@ -1,0 +1,14 @@
+[package]
+name = "hypr-star"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+rustix = { version = "1", features = ["fs", "time"] }
+signal-hook = "0.4"
+wayland-client = "0.31"
+wayland-protocols = { version = "0.32", features = ["client", "unstable"] }
+wayland-protocols-misc = { version = "0.3", features = ["client"] }
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }
+xkbcommon = { version = "0.9", default-features = false }
